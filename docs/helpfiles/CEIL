@@ -1,0 +1,10 @@
+> CEIL(expr)
+
+NOMBRE:
+    CEIL
+
+DESCRIPCION:
+    Devuelve el menor entero mayor o igual que el resultado de la expresion.
+
+cell documentation
+

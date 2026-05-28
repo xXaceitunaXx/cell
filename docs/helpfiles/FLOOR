@@ -1,0 +1,10 @@
+> FLOOR(expr)
+
+NOMBRE:
+    FLOOR
+
+DESCRIPCION:
+    Devuelve el mayor entero menor o igual que el resultado de la expresion.
+
+cell documentation
+

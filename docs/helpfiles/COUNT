@@ -1,0 +1,10 @@
+> COUNT(arg1, ..., argn)
+
+NOMBRE:
+    COUNT
+
+DESCRIPCION:
+    Devuelve la cantidad de valores considerados. Un rango cuenta como todos los valores que contiene.
+
+cell documentation
+

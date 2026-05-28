@@ -1,0 +1,10 @@
+> ROUND(expr)
+
+NOMBRE:
+    ROUND
+
+DESCRIPCION:
+    Devuelve el resultado de la expresion redondeado.
+
+cell documentation
+

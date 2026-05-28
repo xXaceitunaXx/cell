@@ -1,0 +1,9 @@
+> SUM(arg1, ..., argn)
+
+NOMBRE:
+    SUM
+
+DESCRIPCION:
+    Devuelve la suma de todos los valores recibidos. Los rangos se expanden antes de sumar.
+cell documentation
+

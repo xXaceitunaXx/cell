@@ -1,0 +1,10 @@
+> IF(condition, expr_true, expr_false)
+
+NOMBRE:
+    IF
+
+DESCRIPCION:
+    Evalua la condicion 'condition' y devuelve expr_true si es cierta; en caso contrario devuelve expr_false.
+
+cell documentation
+

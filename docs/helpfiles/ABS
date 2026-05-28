@@ -1,0 +1,10 @@
+> ABS(expr)
+
+NOMBRE:
+    ABS
+
+DESCRIPCION:
+    Devuelve el valor absoluto del resultado de la expresion.
+
+cell documentation
+

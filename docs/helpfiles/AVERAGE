@@ -1,0 +1,10 @@
+> AVERAGE(arg1, ..., argn)
+
+NOMBRE:
+    AVERAGE
+
+DESCRIPCION:
+    Devuelve la media aritmetica de todos los valores recibidos. Los rangos se expanden antes de calcularla.
+
+cell documentation
+

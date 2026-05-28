@@ -1,0 +1,10 @@
+> MAX(arg1, ..., argn)
+
+NOMBRE:
+    MAX
+
+DESCRIPCION:
+    Devuelve el mayor valor entre todos los argumentos. Los rangos se expanden antes de comparar.
+
+cell documentation
+

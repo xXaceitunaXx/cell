@@ -1,0 +1,10 @@
+> PRODUCT(arg1, ..., argn)
+
+NOMBRE:
+    PRODUCT
+
+DESCRIPCION:
+    Devuelve el producto de todos los valores recibidos. Los rangos se expanden antes de multiplicar.
+
+cell documentation
+

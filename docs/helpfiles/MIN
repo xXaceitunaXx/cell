@@ -1,0 +1,10 @@
+> MIN(arg1, ..., argn)
+
+NOMBRE:
+    MIN
+
+DESCRIPCION:
+    Devuelve el menor valor entre todos los argumentos. Los rangos se expanden antes de comparar.
+
+cell documentation
+
